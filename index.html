@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+    <h1 id="title">Hello World</h1>
+
+    <button onclick="changeText()">Click Me...?</button>
+
+
+    <!-- Assignment -->
+    <div id="status"></div>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button id="greetBtn">Greet Me</button>
+
+    <ul id="numberList"></ul>
+
+    <!-- placing script at the end of body element is recommended -->
+    <!-- Introducing javascript code -->
+    <!-- method 1. Include JS using an internal JS file -->
+    <script>
+        let name = 'Bayisa Bedasa'
+        console.log(name) // debugging your code
+        let message = "This is my first line of code in JS"
+        console.log(message);
+    </script>
+
+    <!-- method 2. Include Js using an external JS file- Recommended -->
+    <script src="js/script.js"></script>
+    <script src="js/script2.js"></script>
+</body>
+
+</html>

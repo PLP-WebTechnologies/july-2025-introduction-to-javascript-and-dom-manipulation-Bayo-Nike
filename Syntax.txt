@@ -1,0 +1,46 @@
+1. Statements -simply actions
+let name='Bayisa'
+2.case sensitive
+let Name='Bayisa' #different from variable 'name'
+3.code blocks {}
+4. 2 types of comments
+    single line i.e. # This is single line comments
+    multiple line i.e. 
+    /*
+    
+    This is multiple
+     line comments
+     */
+5. semicolons (optional) -if every Statement is on its line (blocked)
+
+3 ways of declaring variables
+1. using let keyword
+// see below case-sensitive
+    let country="Kenya";
+    let Country="Ethiopia";
+    let COUNTRY="USA";
+2. using const keyword // for values that do not change 
+    const pi=3.14152;
+    const birthYear=1988;
+    birthYear=2000 // Error
+2. using var keyword // Not recommended 
+    var gender="Male";
+
+
+Datatypes
+1. Primitive(basic)
+    String: let city="Finfinne";
+    Number: let age=23;
+    Boolean: let isSunny=true;
+    Undefined: let address;
+    Null: let middleName=null; //value is intentionally empty
+    null (is empty value) vs 0 (not empty value, it is a value)
+
+2.Non-Promitive (complex)
+    Objet: represents properties of s/th. key:value pairs
+        let person={
+            name:"Bayisa",
+            age:25,
+            email:"badd@gmail.com"
+        }
+    Array: let colors=["red","yellow","blue"] // ordered lists
